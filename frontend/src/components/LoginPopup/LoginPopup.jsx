@@ -83,7 +83,7 @@ const LoginPopup = ({ setShowLogin }) => {
           {currentState === "Sign Up" ? "Create Account" : "Login"}
         </button>
         <div className="login-popup-condition">
-          <input type="checkbox" required />
+          <input type="checkbox"  />
           <p>By continuing, i agree to the terms of use & privacy policy.</p>
         </div>
         {currentState === "Login" ? (
