@@ -1,6 +1,6 @@
 # Food Delivery App 🍔
 
-A full-stack web application for ordering food online. Users can browse a menu, select items, place orders; the admin can manage items/orders. Contains separate frontend and backend systems.
+A full-stack web application for ordering food online. Users can browse a menu, select items, place orders; the admin can manage payment/items/orders. Contains separate frontend and backend systems.
 
 ---
 
